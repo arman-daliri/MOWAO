@@ -1,5 +1,7 @@
 # MOWAO 
 MOWAO: A Multi-Objective metahuristic based on Water Optimization Algorithm
+-
+https://doi.org/10.1016/j.array.2026.101217
 
 ## Files
 The algorithm implementation is in the `mowao` folder.  
